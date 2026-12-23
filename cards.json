@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-23T12:17:48.730Z",
+ "issued": "2026-12-23T12:18:53.342Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -79,7 +79,42 @@
      "sha256": "bfeab42b13943a7fedca78aec3139a01f1a736c7c71d9c9681c7fa9519e845d2"
     }
    ]
+  },
+  {
+   "id": "2026-12-23-csat-2028",
+   "date": "2026-12-23",
+   "grades": [
+    "고2"
+   ],
+   "title": "2028 수능, 이렇게 바뀜",
+   "body": "2027년 11월에 치르는 2028학년도 수능의 과목, 문항 수와 시간, 성적 표기를 6장으로 정리했습니다.",
+   "cards": [
+    {
+     "file": "01-9e77c44d.png",
+     "sha256": "9e77c44d7c4f5632e6cc8c512861f951641c22381140951e624f5e2c5a471482"
+    },
+    {
+     "file": "02-656d6d98.png",
+     "sha256": "656d6d9864361176711ffc3962dde5972e2a73519ab7d6dfbd400ca757fda589"
+    },
+    {
+     "file": "03-13cb8531.png",
+     "sha256": "13cb85314aefacf2fd424c37bec748105706659170dcbc9caa3223578ddaf86d"
+    },
+    {
+     "file": "04-5da53c21.png",
+     "sha256": "5da53c2192dc4fd588ae373457e172a7ee0ad7150399bd36e47fff633ae43603"
+    },
+    {
+     "file": "05-197078aa.png",
+     "sha256": "197078aa8ee3e36d58f36b8c7ff07a4b057a3b7b7274c4f3b00faffe36476d18"
+    },
+    {
+     "file": "06-8203e1e4.png",
+     "sha256": "8203e1e419b41552e8b395f2af6f647f5b2494fd7e6f7633ffc0da2266194e07"
+    }
+   ]
   }
  ],
- "sig": "JjqOx22TL2vYex78G8WSsarUiZMH4qFyXkLO6/D0Tq8spRJS+j8qg5yyxDyCFS9roukJkPGpEpA0gOIYJHqeAQ=="
+ "sig": "Dc5Y3jw0cKhwbVGu/u+hozlJwR/a9VtbdlmlJWFjzEZSWHjLm1OyfHLemcEuOVjRk4bw3DFvOX/Olol9sC4uCA=="
 }
