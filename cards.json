@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "issued": "2026-12-23T11:42:42.171Z",
+ "sets": [
+  {
+   "id": "2026-12-23-hs-credit",
+   "date": "2026-12-23",
+   "grades": [
+    "중3"
+   ],
+   "title": "고교학점제와 고1 내신",
+   "body": "예비 고1 겨울방학에 알아 둘 것. 졸업 학점과 과목 이수 기준, 내신 평가 방식을 7장으로 정리했습니다.",
+   "cards": [
+    {
+     "file": "01-49b23612.png",
+     "sha256": "49b2361252e143cd2ada28fa11cae643682a266d140badd7d93928abda2d27e4"
+    },
+    {
+     "file": "02-6eb3eb1d.png",
+     "sha256": "6eb3eb1d7baf416c1b2fa71ae73ded34efb5db3d799b3a09b53ede009dd39486"
+    },
+    {
+     "file": "03-1edeac1a.png",
+     "sha256": "1edeac1a0a36b30ccb3c956624d13d724339989c5be676cb9597094834848a4b"
+    },
+    {
+     "file": "04-056d3c7b.png",
+     "sha256": "056d3c7bc42564b24015556760e126a6cf1b81032ab5cbbcf743b9c698ccf3d5"
+    },
+    {
+     "file": "05-14ed001c.png",
+     "sha256": "14ed001cd46b279f812a9c74ee18a906487024927f14d7f98451df35734c7f5f"
+    },
+    {
+     "file": "06-d34c538a.png",
+     "sha256": "d34c538a93d8490df45c10dee3bd37ca30f1e995c13e1922e203e09673ba7585"
+    },
+    {
+     "file": "07-f39ce5fe.png",
+     "sha256": "f39ce5fe9c216331439db957c3f8315b627d987a8b61494b606ec03785411cc5"
+    }
+   ]
+  }
+ ],
+ "sig": "ok85T8U2qdJYN7EkOGytFvjo7dKrjNIvx1/8BvJXGioSnL63+SIPtOeMIT7OnosT/ETGtSSQlEab8I2NaNFuCw=="
+}
