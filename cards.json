@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-23T11:42:42.171Z",
+ "issued": "2026-12-23T12:17:48.730Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -40,7 +40,46 @@
      "sha256": "f39ce5fe9c216331439db957c3f8315b627d987a8b61494b606ec03785411cc5"
     }
    ]
+  },
+  {
+   "id": "2026-12-23-regular-admission",
+   "date": "2026-12-23",
+   "grades": [
+    "고3"
+   ],
+   "title": "2027 정시, 1월 4일 원서접수 전에 확인할 것",
+   "body": "원서접수부터 합격 발표, 등록까지의 날짜와 꼭 지켜야 할 지원 규칙을 7장으로 정리했습니다.",
+   "cards": [
+    {
+     "file": "01-0b52b6fb.png",
+     "sha256": "0b52b6fbc622c991cbcb50a561bc895e6dbfd84682b0025081841131986dff2b"
+    },
+    {
+     "file": "02-61c2f71d.png",
+     "sha256": "61c2f71d059a7b91cfc4823c9e78a83c8aa6ba7b46d6cbd0a96655fe1bac139f"
+    },
+    {
+     "file": "03-a6714e11.png",
+     "sha256": "a6714e11525070351e239c6debd6b10cbea6cbacc0b7fb5a2fbfabb0b93065a4"
+    },
+    {
+     "file": "04-23e72e5d.png",
+     "sha256": "23e72e5d253481a58c28f7638416235a9f62e2b6619bc8e3623c6c9047b60b43"
+    },
+    {
+     "file": "05-c551468f.png",
+     "sha256": "c551468f20bb51b4848fb3a3ee0ec86897cb0a148428f818bea7a53ff96ecbed"
+    },
+    {
+     "file": "06-47a638b4.png",
+     "sha256": "47a638b4e7a63a6af9f6de41b3ba31dd7df0249e423c8927c8b47f02fd510ea9"
+    },
+    {
+     "file": "07-bfeab42b.png",
+     "sha256": "bfeab42b13943a7fedca78aec3139a01f1a736c7c71d9c9681c7fa9519e845d2"
+    }
+   ]
   }
  ],
- "sig": "ok85T8U2qdJYN7EkOGytFvjo7dKrjNIvx1/8BvJXGioSnL63+SIPtOeMIT7OnosT/ETGtSSQlEab8I2NaNFuCw=="
+ "sig": "JjqOx22TL2vYex78G8WSsarUiZMH4qFyXkLO6/D0Tq8spRJS+j8qg5yyxDyCFS9roukJkPGpEpA0gOIYJHqeAQ=="
 }
