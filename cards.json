@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-23T12:18:53.342Z",
+ "issued": "2026-12-26T16:23:24.356Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -114,7 +114,42 @@
      "sha256": "8203e1e419b41552e8b395f2af6f647f5b2494fd7e6f7633ffc0da2266194e07"
     }
    ]
+  },
+  {
+   "id": "2026-12-27-spaced-review",
+   "date": "2026-12-27",
+   "grades": [
+    "학부모 공통"
+   ],
+   "title": "배운 내용을 오래 기억하는 복습법",
+   "body": "미국 교육부 산하 IES 교사용 지침을 바탕으로, 간격을 두고 다시 보기와 퀴즈로 떠올리기, 정답 확인하기를 6장으로 정리했습니다.",
+   "cards": [
+    {
+     "file": "01-94330d69.png",
+     "sha256": "94330d69f0f7bb8228f22fefac772b075dc62b6c8904183b015272aa281d9fde"
+    },
+    {
+     "file": "02-c62cbab1.png",
+     "sha256": "c62cbab12a227106e7eb0259402d5d409900c58f9cc9b74748873e9ef337d74a"
+    },
+    {
+     "file": "03-a94baf95.png",
+     "sha256": "a94baf958bddccc243392fed8e694ae53003dac4d6f3dd7baf46860f0d11dc62"
+    },
+    {
+     "file": "04-324e44f5.png",
+     "sha256": "324e44f58184c1cc6b678f79dfaa417ba13f9c3ddfeb8426a82ba41c9ae865dc"
+    },
+    {
+     "file": "05-8743fdfa.png",
+     "sha256": "8743fdfa53dcdab2f1066b329b4f9f7049e47e5e2cc096a3b8ac2ba49e52d3b1"
+    },
+    {
+     "file": "06-f9f57b6a.png",
+     "sha256": "f9f57b6aa812e5090b7347e0919fc9f8c808b6c078c5f70a9429dbfd5ed2261c"
+    }
+   ]
   }
  ],
- "sig": "Dc5Y3jw0cKhwbVGu/u+hozlJwR/a9VtbdlmlJWFjzEZSWHjLm1OyfHLemcEuOVjRk4bw3DFvOX/Olol9sC4uCA=="
+ "sig": "5CJ3vdA9i/xngHunNGQ6svjUMTl2ADKZ81zN8tQMMrDi+vGj0hvulTeJnbxEzHJuBQSoVOAqYq9CTE3tdU7qBA=="
 }
