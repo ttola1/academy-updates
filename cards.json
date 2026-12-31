@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-31T16:21:13.554Z",
+ "issued": "2026-12-31T16:22:05.517Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -207,7 +207,34 @@
      "sha256": "7b11540e91d0eabb87a5b914ebb5cb1792cde3381532da4a7a8330feaf090508"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-medical-schools",
+   "date": "2027-01-01",
+   "grades": [
+    "중3"
+   ],
+   "title": "새 의대 2곳, 2030년 첫 신입생 입학이 목표예요",
+   "body": "2026학년도 중3 기준으로 국립순천대와 국립경국대의 의대 정원과 첫 입학 목표를 정리했습니다. 학생 선발 방법은 이번 발표에 포함되지 않았습니다.",
+   "cards": [
+    {
+     "file": "01-c0f9860b.png",
+     "sha256": "c0f9860b2c53c9861911d6ab8f0cffed1492307963ce80f5e290c34ae4328bf8"
+    },
+    {
+     "file": "02-b9c347ab.png",
+     "sha256": "b9c347ab43c1c31052f8870a650a406df3fbb87c686d1940fad14384eb406c55"
+    },
+    {
+     "file": "03-c17fb256.png",
+     "sha256": "c17fb256199fc4ab080bd894a026c52d05b2ec2f07d6110b2ce5488b6dc68b27"
+    },
+    {
+     "file": "04-5c666973.png",
+     "sha256": "5c6669733f3d1384d436d9a75364822652661a619cab1147f83af203ab808581"
+    }
+   ]
   }
  ],
- "sig": "B84vAhLGb43VQiiehY8KwYk9zr+OoVpWDivOhBLFBjTY50ooRZAO99UwY/4fDfu5MJLVyv66eIPYWEzhoZTCBA=="
+ "sig": "pJfKY2Yz2J8sPBbjQsImsHX6c80IgUg2Ha8Ey2XO4vbDHIbFanvaVvrN3TX+l3x/wzAwqkyfzFClgmiXjHuXAA=="
 }
