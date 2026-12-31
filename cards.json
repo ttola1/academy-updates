@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-26T16:23:24.356Z",
+ "issued": "2026-12-31T16:19:56.073Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -149,7 +149,34 @@
      "sha256": "f9f57b6aa812e5090b7347e0919fc9f8c808b6c078c5f70a9429dbfd5ed2261c"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-elementary-reading",
+   "date": "2027-01-01",
+   "grades": [
+    "학부모 공통"
+   ],
+   "title": "초6 셋 중 하나는 책을 거의 안 읽어요",
+   "body": "초4~초6의 하루 독서 시간과 문해력의 관련성을 한국교육과정평가원 자료로 정리했습니다.",
+   "cards": [
+    {
+     "file": "01-83e06e44.png",
+     "sha256": "83e06e44c041f3b7ba4cc381d1da02f99207904eb38b62c3273587c1c47aa43e"
+    },
+    {
+     "file": "02-4e6c1528.png",
+     "sha256": "4e6c15285117b341bead5abaaff323d405a5592e798b65c5d290507af3a1f4d4"
+    },
+    {
+     "file": "03-cc422d25.png",
+     "sha256": "cc422d250f261b54a57110636087777178bc16398db9f46e085d92ee7dc1f8b8"
+    },
+    {
+     "file": "04-0e70042b.png",
+     "sha256": "0e70042bacacdc220037fb1dac9023c4acbe00cbbce571a335e22ff3073044b9"
+    }
+   ]
   }
  ],
- "sig": "5CJ3vdA9i/xngHunNGQ6svjUMTl2ADKZ81zN8tQMMrDi+vGj0hvulTeJnbxEzHJuBQSoVOAqYq9CTE3tdU7qBA=="
+ "sig": "P65iLoes+rsRIK1MMWm08jVH4qj+wWVW/sZO2PHLIIVxlmqsrqraadKLR8lHzDJZFKvHzqLFPplPkALx409tCA=="
 }
