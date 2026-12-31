@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-31T16:19:56.073Z",
+ "issued": "2026-12-31T16:21:13.554Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -176,7 +176,38 @@
      "sha256": "0e70042bacacdc220037fb1dac9023c4acbe00cbbce571a335e22ff3073044b9"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-elementary-ai",
+   "date": "2027-01-01",
+   "grades": [
+    "학부모 공통"
+   ],
+   "title": "초등학생 AI 사용, 정부 안내서에 담긴 약속",
+   "body": "초등학생이 생성형 AI를 쓰기 전에 확인할 사항과 개인정보 보호, 답을 확인하는 방법을 정리했습니다.",
+   "cards": [
+    {
+     "file": "01-cadb8bb1.png",
+     "sha256": "cadb8bb1a886632f4efc5f212ee405b8d4fba08892d05fca273c8f1acf0d8aca"
+    },
+    {
+     "file": "02-ab00e4f2.png",
+     "sha256": "ab00e4f2f9612480c1b3d403f162320f4b5f96833d31bc00c5c9ee24668ec107"
+    },
+    {
+     "file": "03-569322b4.png",
+     "sha256": "569322b45ffe9f2a6a4d31b74dadea32e280803421528ee687273381b24de24d"
+    },
+    {
+     "file": "04-417c47d0.png",
+     "sha256": "417c47d0db668a398eb5b80a91f6492b6db73bfe4a9bf27278ee38c1e8c1a9a5"
+    },
+    {
+     "file": "05-7b11540e.png",
+     "sha256": "7b11540e91d0eabb87a5b914ebb5cb1792cde3381532da4a7a8330feaf090508"
+    }
+   ]
   }
  ],
- "sig": "P65iLoes+rsRIK1MMWm08jVH4qj+wWVW/sZO2PHLIIVxlmqsrqraadKLR8lHzDJZFKvHzqLFPplPkALx409tCA=="
+ "sig": "B84vAhLGb43VQiiehY8KwYk9zr+OoVpWDivOhBLFBjTY50ooRZAO99UwY/4fDfu5MJLVyv66eIPYWEzhoZTCBA=="
 }
