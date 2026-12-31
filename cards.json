@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-31T16:22:52.336Z",
+ "issued": "2026-12-31T16:23:52.691Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -268,7 +268,38 @@
      "sha256": "4417b3131a15c0bc759f861776ac32ae33a9bfa754d667f03668772d69457703"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-yonsei-2028",
+   "date": "2027-01-01",
+   "grades": [
+    "고2"
+   ],
+   "title": "2028 연세대, 정시에서도 학생부를 평가해요",
+   "body": "2026학년도 고2 대상 연세대 서울캠퍼스 시행계획입니다. 정시 일반계열과 수시 논술전형의 변경 사항은 최종 모집요강에서 바뀔 수 있습니다.",
+   "cards": [
+    {
+     "file": "01-08959649.png",
+     "sha256": "0895964937d612b9968ad72bcc1c04259fb2245314f15f5935d8eb51f27c5f65"
+    },
+    {
+     "file": "02-fe8966c0.png",
+     "sha256": "fe8966c01c446a210d90686e46bfdbcccbd4e9506e38f8c1f69d9c49709ec962"
+    },
+    {
+     "file": "03-e53e2c1d.png",
+     "sha256": "e53e2c1d2bafad2b07c9059b003c6c067f31ae5d53f499c7d071385b0914c1c8"
+    },
+    {
+     "file": "04-4daff911.png",
+     "sha256": "4daff9111cce398e368bf42853ae645254acd41e9d850a85da497ac38ebb8237"
+    },
+    {
+     "file": "05-17dd8a34.png",
+     "sha256": "17dd8a34279c868539f88f26d1d216952ddc4836e8389e6b077b2e1ca046b2cb"
+    }
+   ]
   }
  ],
- "sig": "zpQmmvVGgD2QrLTPAUQFfDN0bKAedJJGij4QNF/A6Vu8YGFteyz4Ut9rSrhL803qDy5Zrm1GqUFHCC1p7FzGBw=="
+ "sig": "E4KMmgvJY6m/jG5Jw6R9HEWVbsLIFVGB5yJn5xAlMkEug7V1BxRZgnleOn8lcXhuN7lexQuPfhIw3m5UAx02AQ=="
 }
