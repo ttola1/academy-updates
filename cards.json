@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-31T16:22:05.517Z",
+ "issued": "2026-12-31T16:22:52.336Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -234,7 +234,41 @@
      "sha256": "5c6669733f3d1384d436d9a75364822652661a619cab1147f83af203ab808581"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-school-assessment",
+   "date": "2027-01-01",
+   "grades": [
+    "중1",
+    "중2",
+    "중3",
+    "고1"
+   ],
+   "title": "시험 반영 비율과 수행평가, 학교알리미에서 보는 법",
+   "body": "중학생과 예비 고1이 학교알리미에서 과목별 평가계획과 채점 기준을 찾는 방법을 정리했습니다.",
+   "cards": [
+    {
+     "file": "01-6efd9013.png",
+     "sha256": "6efd9013450b625a7aaa8c9dd22abf357c82e13a968e3a77af55575214265ace"
+    },
+    {
+     "file": "02-c75d5dd5.png",
+     "sha256": "c75d5dd576c3c38f38b4700605c346d432d76af17ed5b492b7e027eda7fe0745"
+    },
+    {
+     "file": "03-b2dc6f09.png",
+     "sha256": "b2dc6f0977fdea9321a98278acb3f71c253760f1e29aa98d584e982be88a96e9"
+    },
+    {
+     "file": "04-d9b6099d.png",
+     "sha256": "d9b6099dc42f71a13058e6d3aecbbe30650e34fe14147875309bd7a11fe9b9a8"
+    },
+    {
+     "file": "05-4417b313.png",
+     "sha256": "4417b3131a15c0bc759f861776ac32ae33a9bfa754d667f03668772d69457703"
+    }
+   ]
   }
  ],
- "sig": "pJfKY2Yz2J8sPBbjQsImsHX6c80IgUg2Ha8Ey2XO4vbDHIbFanvaVvrN3TX+l3x/wzAwqkyfzFClgmiXjHuXAA=="
+ "sig": "zpQmmvVGgD2QrLTPAUQFfDN0bKAedJJGij4QNF/A6Vu8YGFteyz4Ut9rSrhL803qDy5Zrm1GqUFHCC1p7FzGBw=="
 }
