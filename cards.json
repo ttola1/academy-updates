@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2027-01-02T15:38:03.872Z",
+ "issued": "2027-01-02T15:38:50.912Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -380,7 +380,39 @@
      "sha256": "8a7689339b2ba557caec911cdbb1bebbd7f4dce1007ca6b5cf2bc258a7459ddb"
     }
    ]
+  },
+  {
+   "id": "2027-01-03-seoul-assessment-ai",
+   "date": "2027-01-03",
+   "grades": [
+    "중1",
+    "중2",
+    "중3",
+    "고1",
+    "고2",
+    "고3"
+   ],
+   "title": "서울 중·고교 서술형 시험, 이제 AI가 채점할까요?",
+   "body": "채움AI는 선생님의 서·논술형 답안 채점을 도와요. 2027년에는 희망하는 서울 중·고등학교로 넓힐 계획이에요.",
+   "cards": [
+    {
+     "file": "01-e97a1f3a.png",
+     "sha256": "e97a1f3aae6e843073eb78a0dd25bcd41701486dd4d4abdbb25a9fddca42d1e2"
+    },
+    {
+     "file": "02-ad6cb548.png",
+     "sha256": "ad6cb5481c9695682fe33ddb78310094c370da88012ea3403ec525b2b0bb20d6"
+    },
+    {
+     "file": "03-286ac006.png",
+     "sha256": "286ac006293c7d881ae56d06e983f0d9d7ffba2c915ea8389ad9ea09de52e8f3"
+    },
+    {
+     "file": "04-a6b6de66.png",
+     "sha256": "a6b6de66cc0e4aca4c36f33c9f728da5f0f3d05681636f95514a0fb26b316d51"
+    }
+   ]
   }
  ],
- "sig": "w7xLOqI+D/YDVCsH2967sN99fZPa4nkkaT1RMD2ssmFP1Yzus/YJGKc/M2ovS2ssQpjiouYNS+iIzXcrTzkPDQ=="
+ "sig": "tr7pbx8baFAyBQ+TNAyvdzqbeXDcgs3WjcWccz+QfQlsCams+WZCgtkhbC5m7cdV/WiuxGD4uNP63PqrPPWhBg=="
 }
