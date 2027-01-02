@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2027-01-02T15:38:50.912Z",
+ "issued": "2027-01-02T15:39:28.908Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -412,7 +412,37 @@
      "sha256": "a6b6de66cc0e4aca4c36f33c9f728da5f0f3d05681636f95514a0fb26b316d51"
     }
    ]
+  },
+  {
+   "id": "2027-01-03-school-violence-admissions",
+   "date": "2027-01-03",
+   "grades": [
+    "중3",
+    "고1",
+    "고2",
+    "고3"
+   ],
+   "title": "고교 졸업 때까지 학폭 조치, 대입 반영 확정일까요?",
+   "body": "교육부가 고교 졸업 때까지의 학교폭력 조치 사항을 대입에 반영하도록 범위를 넓히려 해요. 법 개정이 필요한 내용이 있고 구체적인 시행 날짜는 아직 나오지 않았어요.",
+   "cards": [
+    {
+     "file": "01-67c51915.png",
+     "sha256": "67c519158b15d4d894a5846fc7b5ac924758495055ce72afbdc19945f70f86ee"
+    },
+    {
+     "file": "02-8fc2ed32.png",
+     "sha256": "8fc2ed329a434528167e7336d7d9bb449fbe674d90b5ab25ce89ba9cf4245492"
+    },
+    {
+     "file": "03-4a146750.png",
+     "sha256": "4a1467509489c4c989dbe30c5c09622cfbe4dbe58b1026458194ad806459553c"
+    },
+    {
+     "file": "04-15d9aea2.png",
+     "sha256": "15d9aea2ddc4eb1acb1c4fd727210948753153bf6642291d81c0975beb058927"
+    }
+   ]
   }
  ],
- "sig": "tr7pbx8baFAyBQ+TNAyvdzqbeXDcgs3WjcWccz+QfQlsCams+WZCgtkhbC5m7cdV/WiuxGD4uNP63PqrPPWhBg=="
+ "sig": "1tVgzV1qFGekEcOjodZKYjKOTOvbSnwFstOA5OzAa3ZasUbpM8Vmhl7xYVRwnF0HQ1KL2dIN/j8yFKcUpDV7Bw=="
 }
