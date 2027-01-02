@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2026-12-31T16:24:41.796Z",
+ "issued": "2027-01-02T15:37:06.238Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -326,7 +326,34 @@
      "sha256": "1eabc5d91a82ce0578908a72e12459291f16ddc0f34fa95fc60166356e71657b"
     }
    ]
+  },
+  {
+   "id": "2027-01-03-grade6-vocabulary",
+   "date": "2027-01-03",
+   "grades": [
+    "학부모 공통"
+   ],
+   "title": "낱말 뜻을 찾고도, 학생들은 뭐가 어려울까요?",
+   "body": "초6 대상이에요. 학생들이 낱말 뜻을 찾고도 겪는 어려움과 초6 국어 교과서 어휘를 익히는 「하루쏙어휘」를 소개해요.",
+   "cards": [
+    {
+     "file": "01-7089d9ec.png",
+     "sha256": "7089d9ecb7ff750eb658d0f66ed2b7c60a6fdbae069e83911bb4b8e3f366fd01"
+    },
+    {
+     "file": "02-ba835b34.png",
+     "sha256": "ba835b341fbb6f25f76298a5622e0a90d1ceb3f8210006482fccdc2e1acc9b89"
+    },
+    {
+     "file": "03-27c89f00.png",
+     "sha256": "27c89f0074dbedbb4fae4c9cb02828314aa6809f3a1266784b36dbfbf7d28045"
+    },
+    {
+     "file": "04-4a7f70e2.png",
+     "sha256": "4a7f70e2e4ef10d097e0a9253235ccfc4a19acbf932bd106bb633bb2c872e477"
+    }
+   ]
   }
  ],
- "sig": "n6p71HboDxgwZHDQvbnB61W+viM29Qa34x9GecNyc51Byd+oBV09k1qVmRjOcw8r8wigCen6Vxs0NLwy8NB4BQ=="
+ "sig": "bM/HeaZMAUxseuyLNachV370AZTTefxRiJ1Dy9ad9I8c0zs0iA9o5Bhh1L528KQSA0zlBAxfFrGj/gboGN4iDA=="
 }
