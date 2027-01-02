@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2027-01-02T15:39:28.908Z",
+ "issued": "2027-01-02T15:40:16.892Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -442,7 +442,42 @@
      "sha256": "15d9aea2ddc4eb1acb1c4fd727210948753153bf6642291d81c0975beb058927"
     }
    ]
+  },
+  {
+   "id": "2027-01-03-korea-university-2028",
+   "date": "2027-01-03",
+   "grades": [
+    "고2"
+   ],
+   "title": "2028학년도 고려대 학교추천, 수능 최저 예외는?",
+   "body": "2028학년도 고려대 서울캠퍼스 시행계획에서 학교추천전형은 의학과를 제외하고 수능 최저를 없애요. 학업우수전형은 2단계에 면접 20%를 새로 반영해요. 최종 모집요강에서 바뀔 수 있어요.",
+   "cards": [
+    {
+     "file": "01-3639f169.png",
+     "sha256": "3639f169d2007d0c13a6c8cb8ec47956368d483c4d997e1b140c2a2489fda66e"
+    },
+    {
+     "file": "02-cca46881.png",
+     "sha256": "cca468816cc090a426607b928ec06d27e6a966a6ff44ca409d91126a761ace39"
+    },
+    {
+     "file": "03-b5a6fb82.png",
+     "sha256": "b5a6fb82f0fb68d60317526583f720558d10fb28bf5acab6ee1f9198e3c08428"
+    },
+    {
+     "file": "04-481496a3.png",
+     "sha256": "481496a368185e63db0579fbe6d7dfc128dfb8a53d418d95878e37eeebf4ce71"
+    },
+    {
+     "file": "05-3d5c7542.png",
+     "sha256": "3d5c75428832736ac06e8daf41caf61631f65815309fb228403aa35378607602"
+    },
+    {
+     "file": "06-cefaf77c.png",
+     "sha256": "cefaf77c34dc5b63e7979c5edc3842e8b4e98f7a10294da8d364391171d4e191"
+    }
+   ]
   }
  ],
- "sig": "1tVgzV1qFGekEcOjodZKYjKOTOvbSnwFstOA5OzAa3ZasUbpM8Vmhl7xYVRwnF0HQ1KL2dIN/j8yFKcUpDV7Bw=="
+ "sig": "uKczKL/8In6uit8tOBXdmZZSdGc1EjlwO1LONm2tZ9cvhi+100P5+ygIXqE+2YnAj1Q1tC/Pro3ugz3TLuenDg=="
 }
