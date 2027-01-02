@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2027-01-02T15:40:16.892Z",
+ "issued": "2027-01-02T15:41:11.556Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -477,7 +477,36 @@
      "sha256": "cefaf77c34dc5b63e7979c5edc3842e8b4e98f7a10294da8d364391171d4e191"
     }
    ]
+  },
+  {
+   "id": "2027-01-03-csat-2026-grade1",
+   "date": "2027-01-03",
+   "grades": [
+    "고1",
+    "고2",
+    "고3"
+   ],
+   "title": "2026학년도 수능 수학 1등급, 2.9%와 8.7% 중 재학생은?",
+   "body": "2025년 11월에 치른 2026학년도 수능 수학 1등급 비율은 재학생 2.9%, 졸업생 8.7%예요. 이 비교만으로 재수하면 성적이 오른다고 볼 수 없어요.",
+   "cards": [
+    {
+     "file": "01-928d214b.png",
+     "sha256": "928d214bb78867f49dc952cf966723ca5a5dbc4a190c841b6a1b670b3040c1fa"
+    },
+    {
+     "file": "02-b4e25ead.png",
+     "sha256": "b4e25ead0efd452c863f06af2eee0d342aff3146defe0dfb2f89f4f19250fbc5"
+    },
+    {
+     "file": "03-b7baf53d.png",
+     "sha256": "b7baf53d2f0ad48f6cc9442507ace37605de4dd54d4f1225b5d565bc171b698c"
+    },
+    {
+     "file": "04-b568e7cf.png",
+     "sha256": "b568e7cf69f6c30509a78e6fe516c1a2752e556b34f0e3ceda9e1221b1b29a9d"
+    }
+   ]
   }
  ],
- "sig": "uKczKL/8In6uit8tOBXdmZZSdGc1EjlwO1LONm2tZ9cvhi+100P5+ygIXqE+2YnAj1Q1tC/Pro3ugz3TLuenDg=="
+ "sig": "uAsQyfL64t2Az55bSgqkSVjxoVbXhxw/yQUdFZNz3zX1nSbUnrfkXto2l661TTYIRNPT6SG/0Ye3tyKsVC/EBg=="
 }
