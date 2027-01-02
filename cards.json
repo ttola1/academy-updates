@@ -1,6 +1,6 @@
 {
  "v": 1,
- "issued": "2027-01-02T15:37:06.238Z",
+ "issued": "2027-01-02T15:38:03.872Z",
  "sets": [
   {
    "id": "2026-12-23-hs-credit",
@@ -353,7 +353,34 @@
      "sha256": "4a7f70e2e4ef10d097e0a9253235ccfc4a19acbf932bd106bb633bb2c872e477"
     }
    ]
+  },
+  {
+   "id": "2027-01-03-elementary-homework",
+   "date": "2027-01-03",
+   "grades": [
+    "학부모 공통"
+   ],
+   "title": "초등 숙제, 많이 할수록 더 좋을까요?",
+   "body": "초등 대상이에요. 영국 EEF가 초·중·고 연구 43편을 검토한 결과, 숙제는 분량보다 질이 더 중요해 보여요. 근거 강도는 ‘매우 제한적’이에요.",
+   "cards": [
+    {
+     "file": "01-3c7d1f58.png",
+     "sha256": "3c7d1f58f0fbdb7173f4b8cab12c3ec270d28251652891d2a57168c6f8ea8b95"
+    },
+    {
+     "file": "02-534cb69b.png",
+     "sha256": "534cb69b24286270dc70c8e89a1fb91b98c1d202ac3e7a27e30db4511f64a8ff"
+    },
+    {
+     "file": "03-472bb56d.png",
+     "sha256": "472bb56d7dff8ba3c8b82b58ed2bb08cac1b9bd568a2f9d1a5ad1569156e9a96"
+    },
+    {
+     "file": "04-8a768933.png",
+     "sha256": "8a7689339b2ba557caec911cdbb1bebbd7f4dce1007ca6b5cf2bc258a7459ddb"
+    }
+   ]
   }
  ],
- "sig": "bM/HeaZMAUxseuyLNachV370AZTTefxRiJ1Dy9ad9I8c0zs0iA9o5Bhh1L528KQSA0zlBAxfFrGj/gboGN4iDA=="
+ "sig": "w7xLOqI+D/YDVCsH2967sN99fZPa4nkkaT1RMD2ssmFP1Yzus/YJGKc/M2ovS2ssQpjiouYNS+iIzXcrTzkPDQ=="
 }
